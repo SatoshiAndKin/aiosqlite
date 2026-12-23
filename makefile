@@ -21,7 +21,7 @@ venv: .venv
 	echo 'run `source .venv/bin/activate` to activate virtualenv'
 
 test:
-	python -m coverage run -m $(PKG).tests
+	python -m coverage run -m $(PKG).tests -f
 	python -m coverage report
 	python -m mypy -p $(PKG)
 
