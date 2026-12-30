@@ -6,11 +6,15 @@ multi-ecosystem-groups:
     open-pull-requests-limit: 1
 updates:
   - package-ecosystem: "github-actions"
+    cooldown:
+      default-days: 3
     directory: "/"
     patterns:
       - '*'
     multi-ecosystem-group: weekly-dependencies
   - package-ecosystem: "pip"
+    cooldown:
+      default-days: 3
     directory: "/"
     patterns:
       - '*'
